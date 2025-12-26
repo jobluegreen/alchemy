@@ -1,0 +1,19 @@
+{
+   "action": {
+      "default_icon": "48x48.png",
+      "default_popup": "src/pages/popup/index.html"
+   },
+   "content_scripts": [  ],
+   "default_locale": "en",
+   "description": "__MSG_extensionDescription__",
+   "icons": {
+      "128": "128x128.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuwpv9TcLzvJTPmi1LSAc/YgpbvJp/tI4qrHtmSozEz+BQfL4aL4Sl0Wo47msy9hZdfJHSiJoZOtDEVngjOeyFWNTy8L5TROOKJTT37XuicEETJX/1VOhytb0q9k5EOvyyQ6QamW+N3xl3rXhKPNq7AWUVyQ+LolOuJHJycMtp71QXfdG8BrI1deMctR+oXwgDjyNZ4HiuTQBQuZZLt+xDFnKpH9DC5vu9KsFAUMNo1Uw0jpPqYVlSh7ieGdwtXdqG8ycPzqmMRtP6TJK/jPLD6GZtu3B+CSuVvzNjWK7EswRn2mvcfzpyneq+oViBvEVXr42G4rJ3i4UUZOH13Vx6wIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extensionName__",
+   "permissions": [  ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "0.0.1",
+   "web_accessible_resources": [  ]
+}
